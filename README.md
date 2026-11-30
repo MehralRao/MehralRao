@@ -1,10 +1,10 @@
 # Mehral Arif Rao
 
-**Artificial Intelligence Undergraduate | Deep Learning · Neural Networks · Computer Vision**
+**Artificial Intelligence Undergraduate | Deep Learning · Computer Vision · Generative AI · AI Automation**
 
 I am a BS Artificial Intelligence student at Bahria University, with a particular interest in understanding, designing, and training neural networks for real-world problems. My work spans computer vision, generative models, sequence learning, and intelligent applications powered by large language models.
 
-I am interested in developing reliable AI systems, exploring model architectures, and bridging the gap between research and practical implementation.
+I am interested in developing reliable AI systems, exploring neural network architectures, and bridging the gap between research and practical implementation. I am also expanding my focus into AI agents, intelligent automation, and production-oriented generative AI applications.
 
 ## Research & technical interests
 
@@ -12,7 +12,9 @@ I am interested in developing reliable AI systems, exploring model architectures
 - Computer vision and medical image analysis
 - Generative adversarial networks and image-to-image translation
 - Recurrent neural networks, Transformers, and hybrid models
-- Generative AI, natural language processing, and retrieval-augmented generation
+- Generative AI, large language models, and retrieval-augmented generation (RAG)
+- AI agents, intelligent automation, and tool-integrated workflows (current learning focus)
+- Applied machine learning and model evaluation
 
 ## Experience
 
@@ -43,6 +45,10 @@ Developed and evaluated machine learning models and neural networks, including C
 | Data analysis | NumPy, Pandas, MATLAB |
 | Application development | Flask, Gradio |
 | Development tools | Git, GitHub |
+
+## Current development focus
+
+Building end-to-end AI projects that combine model development, evaluation, application integration, and deployment. My next areas of exploration include agentic AI, automated workflows, multimodal applications, and real-time computer vision.
 
 ## Education
 
