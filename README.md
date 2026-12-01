@@ -27,12 +27,12 @@ Developed and evaluated machine learning models and neural networks, including C
 
 | Project | Focus |
 | --- | --- |
-| Scenic Image Colorization | Conditional GANs, generator–discriminator architecture, PyTorch |
+| [ChromaGAN — Scenic Image Colorization](https://github.com/MehralRao/ChromaGAN-Image-Colorization) | Conditional GANs, generator–discriminator architecture, PyTorch |
 | Brain Tumor Detection | MRI image analysis, EfficientNetB3, SVM and Decision Tree classifiers |
 | AI Research Assistant | PDF question answering, RAG, LangChain, FAISS and Hugging Face embeddings |
 | Healthify AI | Symptom analysis, NLP, LLM and nutrition API integration |
 
-*Project repositories and detailed documentation will be added as they are prepared for publication.*
+*Additional project repositories and detailed documentation will be added as they are prepared for publication.*
 
 ## Technical toolkit
 
