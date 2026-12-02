@@ -28,7 +28,7 @@ Developed and evaluated machine learning models and neural networks, including C
 | Project | Focus |
 | --- | --- |
 | [ChromaGAN — Scenic Image Colorization](https://github.com/MehralRao/ChromaGAN-Image-Colorization) | Conditional GANs, generator–discriminator architecture, PyTorch |
-| Brain Tumor Detection | MRI image analysis, EfficientNetB3, SVM and Decision Tree classifiers |
+| [NeuroVision AI — Explainable MRI Classification](https://github.com/MehralRao/NeuroVision-AI) | EfficientNetB3, Grad-CAM, OpenCV, SVM and Decision Tree |
 | AI Research Assistant | PDF question answering, RAG, LangChain, FAISS and Hugging Face embeddings |
 | Healthify AI | Symptom analysis, NLP, LLM and nutrition API integration |
 
