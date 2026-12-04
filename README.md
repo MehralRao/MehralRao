@@ -30,7 +30,7 @@ Developed and evaluated machine learning models and neural networks, including C
 | [ChromaGAN — Scenic Image Colorization](https://github.com/MehralRao/ChromaGAN-Image-Colorization) | Conditional GANs, generator–discriminator architecture, PyTorch |
 | [NeuroVision AI — Explainable MRI Classification](https://github.com/MehralRao/NeuroVision-AI) | EfficientNetB3, Grad-CAM, OpenCV, SVM and Decision Tree |
 | AI Research Assistant | PDF question answering, RAG, LangChain, FAISS and Hugging Face embeddings |
-| Healthify AI | Symptom analysis, NLP, LLM and nutrition API integration |
+| [Healthify AI — Health & Nutrition Information Studio](https://github.com/MehralRao/Healthify-AI) | GPT-OSS, hybrid RAG, FAISS, spaCy, USDA API and custom Flask web application |
 
 *Additional project repositories and detailed documentation will be added as they are prepared for publication.*
 
@@ -41,9 +41,9 @@ Developed and evaluated machine learning models and neural networks, including C
 | Programming | Python, C++, Java, SQL |
 | Deep learning | PyTorch, TensorFlow |
 | Computer vision & machine learning | OpenCV, Scikit-learn |
-| Generative AI & NLP | LangChain, FAISS, Hugging Face embeddings, RAG, LLMs |
+| Generative AI & NLP | LangChain, FAISS, spaCy, Sentence Transformers, Groq, RAG, LLMs |
 | Data analysis | NumPy, Pandas, MATLAB |
-| Application development | Flask, Gradio |
+| Application development | Flask, Gradio, HTML, CSS, JavaScript |
 | Development tools | Git, GitHub |
 
 ## Current development focus
